@@ -1,0 +1,27 @@
+body.light {
+    background-color: #f7f7f7;
+    color: #222;
+}
+
+body.dark {
+    background-color: #1e1e1e;
+    color: #eee;
+}
+
+.card {
+    border-radius: 10px;
+}
+
+.list-group-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+button {
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
